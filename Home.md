@@ -1,1 +1,1 @@
-Bienvenue sur l'Espace d'Inter-opérabilité des Messageries Instantanées de Santé (EIMIS)
+Bienvenue sur le Wiki de l'Espace d'Inter-opérabilité des Messageries Instantanées de Santé (EIMIS)
