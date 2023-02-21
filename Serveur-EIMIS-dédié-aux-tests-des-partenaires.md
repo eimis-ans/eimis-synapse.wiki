@@ -33,7 +33,7 @@ Vous pourrez alors évaluer la capacité de votre serveur à se fédérer via le
   - soit développer vous-même ce bridge
 
 ## Lancer une discussion depuis votre application de MI
-- Si votre application de MI est compatible avec le protocole Matrix, vous pourrez retrouver l'utilisateur créé sur le serveur Matrix en le recherchant avec cette référence : 
+Une fois que votre MI aura validé sa capacité à être fédérée vous pourrez retrouver l'utilisateur créé sur le serveur Matrix en le recherchant avec cette référence : 
 @<nom d'utilisateur>:matrix.preprod.eimis.incubateur.net  
 Par exemple, si l'utilisateur créé est "compte_test" alors il pourra être trouvé avec la référence :  
 `@compte_test:matrix.preprod.eimis.incubateur.net`  
