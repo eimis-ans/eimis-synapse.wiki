@@ -1,1 +1,1 @@
-Welcome to the eimis-synapse wiki!
+Bienvenue sur l'Espace d'Inter-opérabilité des Messageries Instantanées de Santé (EIMIS)
