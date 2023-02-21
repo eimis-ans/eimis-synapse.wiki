@@ -6,8 +6,10 @@ Ce serveur est basé sur synapse, l'implémentation de référence du backend Ma
 URL : https://matrix.preprod.eimis.incubateur.net/
 
 Ce serveur contient : 
-- un salon de discussion public : #federation_public:matrix.preprod.eimis.incubateur.net
-- un salon de discussion privé accessible sur invitation (à demander par mail à l'équipe eimis): #federation_prive:matrix.preprod.eimis.incubateur.net 
+- un salon de discussion public :  
+`#federation_public:matrix.preprod.eimis.incubateur.net`
+- un salon de discussion privé accessible sur invitation (à demander par mail à l'équipe eimis):  
+`#federation_prive:matrix.preprod.eimis.incubateur.net` 
 
 # Limitations
 - aucune donnée sur ce serveur n'est sauvegardée pour l'instant
@@ -17,15 +19,12 @@ Ce serveur contient :
 :warning: Ne fédérez pas votre serveur de production avec ce serveur de test, utilisez un serveur de développement ou de test. :warning:
 
 # Mode d'emploi
-Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantannée et le serveur de test Matrix, vous devez : 
-- créer un utilisateur de test sur le serveur de test Matrix
-- vérifier que votre serveur de MI est compatible avec le mécanisme de fédération
-- Lancer depuis votre application de MI une discussion avec l'utilisateur précédemment créé
+Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantannée et le serveur de test Matrix, vous devrez suivre les étapes décrites dans les 3 chapitres suivants.
 
-## Création d'un utilisateur de test sur le serveur de test Matrix
+## Créer un utilisateur de test sur le serveur de test Matrix
 Procédure à suivre : [Créer un utilisateur sur le serveur de test](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
 
-## Vérification de la compatibilité avec le mécanisme de fédération
+## Vérifier la compatibilité avec le mécanisme de fédération Matrix
 - Si vous utilisez un serveur Synapse, suivez la [documentation officielle](https://matrix-org.github.io/synapse/latest/federate.html) pour mettre en place la fédération.  
 Vous pourrez alors évaluer la capacité de votre serveur à se fédérer via le [testeur mis en place par Matrix](https://federationtester.matrix.org/).  
 - Si vous n'utilisez pas un serveur synapse, reportez-vous à sa documentation.  
@@ -33,4 +32,10 @@ Vous pourrez alors évaluer la capacité de votre serveur à se fédérer via le
   - soit utiliser un des [bridges existants](https://matrix.org/bridges/) permettant la discussion entre votre protocole et le protocole matrix
   - soit développer vous-même ce bridge
 
-## Lancer une discussion
+## Lancer une discussion depuis votre application de MI
+- Si votre application est compatible avec le protocole Matrix, vous devrez pouvoir retrouver l'utilisateur créé sur le serveur Matrix en le recherchant avec cette référence : 
+@<nom d'utilisateur>:matrix.preprod.eimis.incubateur.net  
+Par exemple, si l'utilisateur créé est "compte_test" alors il pourra être trouvé avec la référence :  
+`@compte_test:matrix.preprod.eimis.incubateur.net`  
+![image](https://user-images.githubusercontent.com/6680053/220411649-a1a70ba0-84de-4ca0-8d5f-ece44e8ca56e.png)  
+une fois l'utilisateur trouvé, vous n'avez plus qu'à ouvrir la discussion avec lui.
