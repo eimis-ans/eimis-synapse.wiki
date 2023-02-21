@@ -1,4 +1,4 @@
-# Bienvenue sur l'Espace d'Inter opérabilité des Messageries Instantanées de Santé (EIMIS)
+# Bienvenue sur l'Espace d'Inter-opérabilité des Messageries Instantanées de Santé (EIMIS)
 
 ## Que fait-on ?
 
