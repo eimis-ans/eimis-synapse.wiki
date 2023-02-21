@@ -21,7 +21,7 @@ Ce serveur contient :
 # Mode d'emploi
 Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantannée et le serveur de test Matrix, vous devrez suivre les étapes décrites dans les 3 chapitres suivants.
 
-## Créer un utilisateur de test sur le serveur de test Matrix
+## Créer votre utilisateur de test sur le serveur de test Matrix
 Procédure à suivre : [Créer un utilisateur sur le serveur de test](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
 
 ## Vérifier la compatibilité avec le mécanisme de fédération Matrix
