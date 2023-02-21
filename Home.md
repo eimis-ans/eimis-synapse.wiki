@@ -17,3 +17,11 @@ Nous expérimentons l'usage du protocole Matrix pour permettre à différentes m
 ## Comment participer ?
 
 Vous éditez des outils destinés aux professionnels de santé et souhaitez participer à l'expérimentation ? Contactez l'équipe en écrivant à [eimis@beta.gouv.fr](mailto:eimis@beta.gouv.fr)
+
+Ce wiki est tenu à jour par l'équipe pour vous aider à mener vos expérimentations. 
+
+### [Créer un utilisateur sur le serveur de test](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
+### [Serveur EIMIS dédié aux tests des partenaires](https://github.com/tchapgouv/eimis-synapse/wiki/Serveur-EIMIS-d%C3%A9di%C3%A9-aux-tests-des-partenaires)
+
+N'hésitez pas à [nous contacter](mailto:eimis@beta.gouv.fr) pour toute question :) 
+
