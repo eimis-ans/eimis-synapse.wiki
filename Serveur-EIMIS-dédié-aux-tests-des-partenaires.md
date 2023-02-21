@@ -40,4 +40,5 @@ Par exemple, si l'utilisateur créé est "compte_test" alors il pourra être tro
 ![image](https://user-images.githubusercontent.com/6680053/220411649-a1a70ba0-84de-4ca0-8d5f-ece44e8ca56e.png)  
 une fois l'utilisateur trouvé, vous n'avez plus qu'à ouvrir la discussion avec lui.
 
-Si vous avez réussi à établir une discussion entre votre utilisateur de test sur Matrix et un utilisateur sur votre MI, alors :tada: vous avez réussi à établir une fédération :tada: 
+Si vous avez réussi à établir une discussion entre votre utilisateur de test sur Matrix et un utilisateur sur votre MI,  
+alors :tada: vous avez réussi à établir une fédération :tada: 
