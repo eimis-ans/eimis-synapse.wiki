@@ -13,4 +13,4 @@ Nous visons donc à permettre à tous les professionnels de santé de communique
 Nous expérimentons l'usage du protocole Matrix pour permettre à différentes messageries instantanées de se fédérer, ou de s'inter-opérer via des ponts. 
 
 Vous êtes éditeurs de solution et intéressé pour participer à l'expérimentation ? 
-Contactez l'équipe en écrivant à ...
+Contactez l'équipe en écrivant à eimis@beta.gouv.fr
