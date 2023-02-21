@@ -1,0 +1,18 @@
+# Bienvenue sur l'Espace d'Inter-opérabilité des Messageries Instantanées de Santé (EIMIS) 
+
+## Que fait-on ?
+
+Nous permettons à tous les professionnels de santé d’échanger des messages et des documents simplement et en toute sécurité, en instantané. 
+
+Nous créons des conditions favorables à l’adoption des messageries instantanées sécurisées, en remplacement de l’usage des outils grand public. 
+
+## Notre hypothèse 
+
+Les professionnels de santé utiliseraient davantage leur messagerie instantanée sécurisée s'ils étaient certains d'y trouver leurs interlocuteurs et d'y obtenir une réponse.
+
+Nous visons donc à permettre à tous les professionnels de santé de communiquer, même lorsqu’ils utilisent des outils différents, grâce à la mise en oeuvre d’une inter-opérabilité entre les messageries instantanées de santé existantes. 
+
+Nous expérimentons l'usage du protocole Matrix pour permettre à différentes messageries instantanées de se fédérer, ou de s'inter-opérer via des ponts. 
+
+Vous êtes éditeurs de solution et intéressé pour participer à l'expérimentation ? 
+Contactez l'équipe en écrivant à ...
