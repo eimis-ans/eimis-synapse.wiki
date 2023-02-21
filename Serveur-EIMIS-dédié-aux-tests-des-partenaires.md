@@ -11,8 +11,9 @@ Ce serveur contient :
 
 # Limitations
 - aucune donnée sur ce serveur n'est sauvegardée pour l'instant
-- il n'y a pas de contrôle à la création des utilisateurs (pas de vérification de mail, ni de captcha, ...) donc ce serveur est accessible au public.
-Il faut donc faire attention à ne transmettre aucune donnée sensible.
+- il n'y a pas de contrôle à la création des utilisateurs (pas de vérification de mail, ni de captcha, ...) donc ce serveur est accessible au public.  
+
+:warning: Il faut donc faire attention à ne transmettre aucune donnée sensible. :warning: 
 
 # Documentation
 ## Synapse
