@@ -22,9 +22,9 @@ Ce wiki est tenu à jour par l'équipe pour vous aider à mener vos expérimenta
 
 ### Au programme
 
-**[Créer un utilisateur sur le serveur de test](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)**
-
 **[Serveur EIMIS dédié aux tests des partenaires](https://github.com/tchapgouv/eimis-synapse/wiki/Serveur-EIMIS-d%C3%A9di%C3%A9-aux-tests-des-partenaires)**
+
+**[Créer un utilisateur sur le serveur de test](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)**
 
 N'hésitez pas à [nous contacter](mailto:eimis@beta.gouv.fr) pour toute question :) 
 
