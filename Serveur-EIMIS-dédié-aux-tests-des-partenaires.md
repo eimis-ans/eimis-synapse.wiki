@@ -3,7 +3,7 @@ L'équipe d'EIMIS met à disposition des partenaires (éditeurs, GRADeS, ...) un
 # Informations techniques
 Ce serveur est basé sur synapse, l'implémentation de référence du backend Matrix. 
 
-URL : https://matrix.preprod.eimis.incubateur.net/
+URL : https://matrix.preprod.eimis.incubateur.net/_matrix/
 
 Ce serveur contient : 
 - un salon de discussion public :  
@@ -13,7 +13,8 @@ Ce serveur contient :
 
 # Limitations
 - aucune donnée sur ce serveur n'est sauvegardée pour l'instant
-- il n'y a pas de contrôle à la création des utilisateurs (pas de vérification de mail, ni de captcha, ...) donc ce serveur est accessible au public.  
+- il n'y a pas de contrôle à la création des utilisateurs (pas de vérification de mail, ni de captcha, ...) donc ce serveur est accessible au public.
+- ce serveur sera réinitialisé à chaque fin de sprint de l'équipe EIMIS. 
 
 :warning: Il faut donc faire attention à ne transmettre aucune donnée sensible. :warning:  
 :warning: Ne fédérez pas votre serveur de production avec ce serveur de test, utilisez un serveur de développement ou de test. :warning:
