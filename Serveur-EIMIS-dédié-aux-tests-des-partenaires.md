@@ -25,10 +25,9 @@ Ce serveur
 # Mode d'emploi
 Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantannée (MI) et le serveur de test Matrix, vous devrez suivre les étapes décrites dans les 3 chapitres suivants.
 
-## Créer votre utilisateur de test sur le serveur de Matrix Eimis
-Procédure à suivre : [Créer un utilisateur sur le serveur de test Eimis](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
+1. [Créer votre utilisateur de test sur le serveur de Matrix Eimis](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
 
-## Vérifier la compatibilité avec le mécanisme de fédération Matrix
+2. Vérifier la compatibilité avec le mécanisme de fédération Matrix
 - Si votre MI utilise un serveur Synapse, suivez la [documentation officielle](https://matrix-org.github.io/synapse/latest/federate.html) pour mettre en place la fédération.  
 Vous pourrez alors évaluer la capacité de votre serveur à se fédérer via le [testeur mis en place par Matrix](https://federationtester.matrix.org/).  
 - Si votre MI n'utilise pas un serveur synapse, reportez-vous à sa documentation.  
@@ -36,7 +35,7 @@ Vous pourrez alors évaluer la capacité de votre serveur à se fédérer via le
   - soit utiliser un des [bridges existants](https://matrix.org/bridges/) permettant la discussion entre votre protocole et le protocole matrix
   - soit développer vous-même ce bridge
 
-## Lancer une discussion depuis votre application de MI
+3. Lancer une discussion depuis votre application de MI  
 Une fois que votre MI aura validé sa capacité à être fédérée vous pourrez retrouver l'utilisateur créé sur le serveur Matrix Eimis en le recherchant avec cette référence : 
 @<nom d'utilisateur>:matrix.preprod.eimis.incubateur.net  
 Par exemple, si l'utilisateur créé est "compte_test" alors il pourra être trouvé avec la référence :  
