@@ -6,17 +6,20 @@ Ce serveur est basé sur synapse, l'implémentation de référence du backend Ma
 URL : https://matrix.preprod.eimis.incubateur.net/_matrix/
 
 Ce serveur contient : 
-- un salon de discussion public :  
-`#federation_public:matrix.preprod.eimis.incubateur.net`
-- un salon de discussion privé accessible sur invitation (à demander par mail à l'équipe eimis):  
-`#federation_prive:matrix.preprod.eimis.incubateur.net` 
+- un salon de discussion public `#public_federation:matrix.preprod.eimis.incubateur.net` joignable en cliquant sur ce lien :
+https://matrix.to/#/#public_federation:matrix.preprod.eimis.incubateur.net
+- un salon de discussion privé accessible sur invitation (à demander par mail à l'équipe eimis : [eimis@beta.gouv.fr](mailto:eimis@beta.gouv.fr)):  
 
 # Limitations
-- aucune donnée sur ce serveur n'est sauvegardée pour l'instant
-- il n'y a pas de contrôle à la création des utilisateurs (pas de vérification de mail, ni de captcha, ...) donc ce serveur est accessible au public.
-- ce serveur sera réinitialisé à chaque fin de sprint de l'équipe EIMIS. 
+Veuillez prendre en compte le limitations suivantes.
+Ce serveur
+- n'est adossé à aucune sauvegarde pour l'instant
+- sera réinitialisé à chaque fin de sprint de l'équipe EIMIS.  
+=> :warning: tous les échanges et données présentes sur ce serveur sont à considéré comme éphémères :warning:  
+- est accessible à n'importe quelle personne pourvu qu'elle possède un email.
+- n'est pas sur un hébergement de type HDS  
+=> :warning: Il faut donc faire attention à ne transmettre aucune donnée sensible. :warning:  
 
-:warning: Il faut donc faire attention à ne transmettre aucune donnée sensible. :warning:  
 :warning: Ne fédérez pas votre serveur de production avec ce serveur de test, utilisez un serveur de développement ou de test. :warning:
 
 # Mode d'emploi
