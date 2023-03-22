@@ -23,7 +23,7 @@ Ce serveur
 :warning: Ne fédérez pas votre serveur de production avec ce serveur de test, utilisez un serveur de développement ou de test. :warning:
 
 # Mode d'emploi
-Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantannée (MI) et le serveur de test Matrix, vous devrez suivre les étapes décrites dans les 3 chapitres suivants.
+Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantannée (MI) et le serveur de test Matrix, vous devrez suivre les 3 étapes suivantes.
 
 1. [Créer votre utilisateur de test sur le serveur de Matrix Eimis](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
 
