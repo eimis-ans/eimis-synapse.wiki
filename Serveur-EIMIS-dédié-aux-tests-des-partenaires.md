@@ -25,7 +25,7 @@ Ce serveur
 # Mode d'emploi
 Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantannée (MI) et le serveur de test Matrix, vous devrez suivre les 3 étapes suivantes.
 
-1. [Créer votre utilisateur de test sur le serveur de Matrix Eimis](https://github.com/tchapgouv/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
+1. [Créer votre utilisateur de test sur le serveur de Matrix Eimis](https://github.com/eimis-ans/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
 
 2. Vérifier la compatibilité avec le mécanisme de fédération Matrix
 - Si votre MI utilise un serveur Synapse, suivez la [documentation officielle](https://matrix-org.github.io/synapse/latest/federate.html) pour mettre en place la fédération.  
