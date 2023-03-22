@@ -17,4 +17,5 @@ Pour la suite de cette page, nous utiliserons la version d'[Element](https://ele
 ![image](https://user-images.githubusercontent.com/6680053/226947550-a232bab4-ee4b-49ca-ada7-8d8a7ea07201.png)
 
 Votre utilisateur est maintenant créé, connecté et prêt à discuter avec d'autres utilisateurs du serveur de test matrix.  
-Pourquoi pas essayer de joindre un autre utilisateur ?
+Pourquoi pas essayer de joindre un autre utilisateur ?  
+Vous pouvez par exemple essayer d'envoyer un message à l'utilisateur : @erwan_kc:matrix.preprod.eimis.incubateur.net
