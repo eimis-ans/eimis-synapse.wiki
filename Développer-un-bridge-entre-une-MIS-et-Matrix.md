@@ -2,22 +2,21 @@ Si vous êtes un éditeurs de Messagerie Instantanée de Santé (MIS) et que vou
 
 ## Différents types de salons
 
-- Portal rooms / Salle de portail
-Les ponts peuvent s'enregistrer comme contrôlant des morceaux d'espace de noms d'alias de salle, permettant aux utilisateurs de Matrix de rejoindre des salles distantes de manière transparente : 
-par exemple le pont IRC/Matrix contrôle toutes les salles dont le nomcommence par #freenode_.....:matrix.org. 
-Si l'utilisateur saisie : 
+- Portal rooms / salon de portail  
+Les ponts peuvent s'enregistrer comme contrôlant des morceaux d'espace de noms d'alias de salon, permettant aux utilisateurs de Matrix de rejoindre des salons distants de manière transparente : 
+par exemple le pont IRC/Matrix contrôle tous les salons dont le nom commence par #freenode_.....:matrix.org. 
+Par exemple si l'utilisateur saisie : 
 `/join #freenode_#wherever:matrix.org`
-La salle Matrix ainsi rejointe est généralement automatiquement reliée à la salle distante cible : dans cet exemple #wherever sur le réseau IRC freenode. 
-Le contrôle d'accès pour les utilisateurs de Matrix est généralement géré par le côté du réseau distant de la salle. C'est ce qu'on appelle une "salle de portail", et est utile pour rejoindre des salles distantes sans aucune configuration nécessaire.
+Le salon Matrix ainsi rejoint est généralement automatiquement reliée au salon distant cible : dans cet exemple #wherever sur le réseau IRC freenode. 
+Le contrôle d'accès pour les utilisateurs de Matrix est généralement géré par le côté du réseau distant de la salon. C'est ce qu'on appelle un "salon de portail", et est utile pour rejoindre des salons distants sans aucune configuration nécessaire.
 
-- Plumbed rooms
-
-Alternativement, une salle Matrix existante peut être raccordée à une ou plusieurs salles distantes spécifiques en configurant un pont (qui peut être géré par n'importe qui). 
+- Plumbed rooms  
+Alternativement, un salon Matrix existant peut être raccordé à un ou plusieurs salons distants spécifiques en configurant un pont (qui peut être géré par n'importe qui).
 Par exemple, #matrix:matrix.org est relié à : 
-- #matrix sur Freenode
-- matrixdotorg/#matrix sur Slack
-- etc. 
-Le contrôle d'accès pour les utilisateurs de Matrix est nécessairement géré par le côté Matrix de la salle. Ceci est utile pour utiliser Matrix pour relier différentes communautés.
+  * #matrix sur Freenode (IRC)
+  * matrixdotorg/#matrix sur Slack
+  * etc.  
+Le contrôle d'accès pour les utilisateurs de Matrix est nécessairement géré par le côté Matrix du salon. Ceci est utile pour utiliser Matrix pour relier différentes communautés.
 
 ## Différents types de bridges
 
