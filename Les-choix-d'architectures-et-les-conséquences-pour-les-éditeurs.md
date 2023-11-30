@@ -27,8 +27,8 @@ flowchart TD
     O --> A{Ma solution est-elle  \n déjà compatible avec le protocole Matrix \n et son principe de fédération?}
     A --> |oui| B
     B{Quel type de branchement \n puis-je choisir?}
-    B --> |Fédération Matrix| C[<a href='https://github.com/eimis-ans/eimis-synapse/wiki/Les-choix-d'architectures-et-les-cons%C3%A9quences-pour-les-%C3%A9diteurs#f%C3%A9d%C3%A9ration-de-serveurs-matrix'>Je fédère mon serveur \n  Matrix avec celui d'EIMIS</a>]
-    B --> |client Matrix| D[<a href='https://github.com/eimis-ans/eimis-synapse/wiki/Les-choix-d'architectures-et-les-cons%C3%A9quences-pour-les-%C3%A9diteurs#client-matrix-multi-account-branch%C3%A9-sur-serveur-eimis'>Je devrai utiliser \n un <b>client multi-account \n branché sur Synapse EIMIS</b></a>]
+    B --> |Fédération Matrix| C[<a href='https://github.com/eimis-ans/eimis-synapse/wiki/Les-choix-d''architectures-et-les-cons%C3%A9quences-pour-les-%C3%A9diteurs#f%C3%A9d%C3%A9ration-de-serveurs-matrix'>Je fédère mon serveur \n  Matrix avec celui d'EIMIS</a>]
+    B --> |client Matrix| D[<a href='https://github.com/eimis-ans/eimis-synapse/wiki/Les-choix-d''architectures-et-les-cons%C3%A9quences-pour-les-%C3%A9diteurs#client-matrix-multi-account-branch%C3%A9-sur-serveur-eimis'>Je devrai utiliser \n un <b>client multi-account \n branché sur Synapse EIMIS</b></a>]
     A --> |non| F   
     F{Quel type de branchement \n puis-je choisir?}
     F --> |bridge| I[le bridge peut être opéré \n par moi \n ou par EIMIS]
