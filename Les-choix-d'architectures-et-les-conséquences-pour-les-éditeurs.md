@@ -38,5 +38,8 @@ Tous les choix d'implémentation qui ont été présentés dans les 2 schémas p
 ## Bridge opéré par EIMIS
 ![bridge opéré par EIMIS](./bridge_eimis.drawio.svg)
 
+## Bridge opéré par l'éditeur
+![bridge opéré par éditeur](./bridge_editor.drawio.svg)
+
 ## Tous les autres choix
 ![choix d'implémentation](./choix_implementation.drawio.svg)
