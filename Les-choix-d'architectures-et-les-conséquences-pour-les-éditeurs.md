@@ -1,4 +1,3 @@
-# Les arbres de décisions liés au scénarii d'architecture
 Dans l'architecture de Matrix il existe un lien fort entre le serveur de messagerie Synapse et l'identifiant (MXID) des utilisateurs qu'il héberge. Ceci implique qu'en fonction de l'architecture qui sera choisit, un utilisateur physique pourra voir 1 ou plusieurs identifiants : 
 - dans une architecture centralisée classique (1 seul serveur), chaque utilisateur ne possède qu'un seul identifiant
 - dans une architecture fédérée (X serveurs opérés par X éditeurs), un utilisateur physique peut avoir de 1 à X identifiants différents.
