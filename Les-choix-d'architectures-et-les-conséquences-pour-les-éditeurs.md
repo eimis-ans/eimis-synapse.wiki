@@ -8,13 +8,13 @@ L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantag
 
 ```mermaid
 flowchart TD
-    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une architecture centralisée]
+    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une <b>architecture centralisée</b>]
     D --> F{Quel type de branchement \n vais-je choisir?}
-    F --> |bridge| G[le bridge doit être opéré par EIMIS]
+    F --> |bridge| G[le bridge doit être <b>opéré par EIMIS</b>]
     F --> |client Matrix| K[client Matrix]    
     K{Ma solution est-elle  \n déjà basée sur Matrix?}
-    K --> |oui| M[Je devrai utiliser \n un Client multi-account \n branché sur Synapse EIMIS]
-    K --> |non| L[Je devrai utiliser \n un Client simple \n branché sur Synapse EIMIS]
+    K --> |oui| M[Je devrai utiliser \n un client multi-account \n <b>branché sur Synapse EIMIS</b>]
+    K --> |non| L[Je devrai utiliser \n un client \n <b>branché sur Synapse EIMIS</b>]
 ```
 
 
@@ -23,13 +23,13 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une architecture décentralisée]
+    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une <b>architecture décentralisée</b>]
     D --> F{Quel type de branchement \n vais-je choisir?}
     F --> |bridge| G[le bridge peut être opéré \n par moi \n ou par EIMIS]
     F --> |client Matrix| K    
     K{Ma solution est-elle  \n déjà basée sur Matrix?}
-    K --> |oui| M[Je pourrai utiliser \n un client simple \n ou client multi-account]
-    K --> |non| L[Je devrai utiliser \n un Client simple \n branché sur Synapse EIMIS]
+    K --> |oui| M[Je pourrai utiliser \n un client simple \n ou un client multi-account]
+    K --> |non| L[Je devrai utiliser \n un client \n <b>branché sur Synapse EIMIS</b>]
 ```
 
 # Synthèse des choix d'implémentation
