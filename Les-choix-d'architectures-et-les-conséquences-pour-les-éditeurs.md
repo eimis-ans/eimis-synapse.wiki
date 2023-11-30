@@ -8,7 +8,7 @@ L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantag
 
 ```mermaid
 flowchart TD
-    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une **architecture centralisée**]
+    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une architecture centralisée]
     D --> F{Quel type de branchement \n vais-je choisir?}
     F --> |bridge| G[le bridge doit être opéré par EIMIS]
     F --> |client Matrix| K[client Matrix]    
@@ -23,7 +23,7 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une **architecture décentralisée**]
+    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une architecture décentralisée]
     D --> F{Quel type de branchement \n vais-je choisir?}
     F --> |bridge| G[le bridge peut être opéré \n par moi \n ou par EIMIS]
     F --> |client Matrix| K    
