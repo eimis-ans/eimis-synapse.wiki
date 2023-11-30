@@ -23,28 +23,31 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une <b>architecture décentralisée</b>]
-    D --> F{Quel type de branchement \n vais-je choisir?}
-    F --> |bridge| G[le bridge peut être opéré \n par moi \n ou par EIMIS]
-    F --> |client Matrix| K    
-    K{Ma solution est-elle  \n déjà basée sur Matrix?}
-    K --> |oui| M[Je pourrai utiliser \n un client simple \n ou un client multi-account]
-    K --> |non| L[Je devrai utiliser \n un client \n <b>branché sur Synapse EIMIS</b>]
+    O[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une <b>architecture décentralisée</b>]
+    O --> A{Ma solution est-elle  \n déjà compatible avec le protocole Matrix \n et son principe de fédération?}
+    A --> |oui| B
+    B{Quel type de branchement \n puis-je choisir?}
+    B --> |Fédération Matrix| C[Je fédère mon serveur \n  Matrix avec celui d'EIMIS]
+    B --> |client Matrix| D[Je devrai utiliser \n un <b>client multi-account \n branché sur Synapse EIMIS</b>]
+    A --> |non| F   
+    F{Quel type de branchement \n puis-je choisir?}
+    F --> |bridge| I[le bridge peut être opéré \n par moi \n ou par EIMIS]
+    F --> |client Matrix| J[Je devrai utiliser \n un client \n <b>branché sur Synapse EIMIS</b>]
 ```
 
 # Synthèse des choix d'implémentation
-Tous les choix d'implémentation qui ont été présentés dans les 2 schémas précédents peuvent être résumés dans le schéma suivant :  
-<img class="r-stretch" src="https://lh3.googleusercontent.com/drive-viewer/AK7aPaCY4fXlc2mEqOaoZDYJHGBj5y93LhS7R9h5WlA7mEjk487Cb1h6tg4X3Z5ceObK8HJnC_hOcRCwoTU1JNFT5WqVE9jE=w1920-h448"/>
+
 ## Bridge opéré par EIMIS
 ![bridge opéré par EIMIS](./bridge_eimis.drawio.svg)
 
 ## Bridge opéré par l'éditeur
 ![bridge opéré par éditeur](./bridge_editor.drawio.svg)
 
-## Client Matrix branché sur Synapse EIMIS
+## Client Matrix branché sur serveur EIMIS
 ![Client branché sur synapse EIMIS](./client_eimis.drawio.svg)
 
+## Client Matrix multi-account branché sur serveur EIMIS
+![Client multi-account branché sur synapse EIMIS](./client_multiaccount_eimis.drawio.svg)
 
-
-## Tous les autres choix
-![choix d'implémentation](./choix_implementation.drawio.svg)
+## Fédération de serveurs Matrix
+![Fédération de serveurs Matrix](./matrix_federation.drawio.svg)
