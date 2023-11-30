@@ -27,7 +27,7 @@ flowchart TD
     O --> A{Ma solution est-elle  \n déjà compatible avec le protocole Matrix \n et son principe de fédération?}
     A --> |oui| B
     B{Quel type de branchement \n puis-je choisir?}
-    B --> |Fédération Matrix| C[Je fédère mon serveur \n  Matrix avec celui d'EIMIS]
+    B --> |Fédération Matrix| C[<a href='#f%C3%A9d%C3%A9ration-de-serveurs-matrix'>Je fédère mon serveur \n  Matrix avec celui d'EIMIS</a>]
     B --> |client Matrix| D[Je devrai utiliser \n un <b>client multi-account \n branché sur Synapse EIMIS</b>]
     A --> |non| F   
     F{Quel type de branchement \n puis-je choisir?}
