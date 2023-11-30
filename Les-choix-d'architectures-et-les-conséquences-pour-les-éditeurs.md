@@ -35,3 +35,4 @@ flowchart TD
 # Synthèse des choix d'implémentation
 Tous les choix d'implémentation qui ont été présentés dans les 2 schémas précédents peuvent être résumés dans le schéma suivant :  
 <img class="r-stretch" src="https://lh3.googleusercontent.com/drive-viewer/AK7aPaCY4fXlc2mEqOaoZDYJHGBj5y93LhS7R9h5WlA7mEjk487Cb1h6tg4X3Z5ceObK8HJnC_hOcRCwoTU1JNFT5WqVE9jE=w1920-h448"/>
+![choix d'implémentation](choix_implementation.drawio)
