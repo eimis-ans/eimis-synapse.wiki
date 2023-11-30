@@ -7,11 +7,31 @@ L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantag
 
 - Scénario architecture (MXID unique)
 
-<img class="r-stretch" src="https://nuage.pipobimbo.info/s/kXNwAP5dbCZC6AN/download/mermaid-diagram-2023-11-29-145615.png"/>
+```mermaid
+flowchart TD
+    D[Architecture centralisée \n => un seul MXID]
+    D --> F{quel outil ?}
+    F --> G[bridge \n  porté par EIMIS]
+    F --> H[client Matrix]    
+    H --> K{éditeur Matrix \n ou pas?}
+    K --> |matrix| M[Client multi-account]
+    K --> |non matrix| L[Client simple  \n branché sur Synapse EIMIS]
+```
+
+
 
 - Scénario architecture fédérée (MXID multiples)
 
-<img class="r-stretch" src="https://nuage.pipobimbo.info/s/k5trfEDjfizJcCe/download/mermaid-diagram-2023-11-29-145306.png"/>
+```mermaid
+flowchart TD
+    D[Architecture décentralisée \n => plusieurs MXID]
+    D --> F{quel outil ?}
+    F --> G[bridge \n  porté par éditeur  \n ou par EIMIS]
+    F --> H[client Matrix]    
+    H --> K{éditeur Matrix \n ou pas?}
+    K --> |matrix| M[Client simple  \n ou multi-account]
+    K --> |non matrix| L[Client simple  \n branché sur Synapse EIMIS]
+```
 
 # Synthèse des choix d'implémentation
 Tous les choix d'implémentation qui ont été présentés dans les 2 schémas précédents peuvent être résumés dans le schéma suivant : 
