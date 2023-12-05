@@ -31,7 +31,7 @@ flowchart TD
     B --> |client Matrix| D[Je devrai utiliser \n un <a href='https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#client-matrix-multi-account-branch%C3%A9-sur-serveur-eimis'><b>client multi-account \n branché sur Synapse EIMIS</b></a>]
     A --> |non| F   
     F{Quel type de branchement \n puis-je choisir?}
-    F --> |bridge| I[le bridge peut être opéré \n par moi \n ou par EIMIS]
+    F --> |bridge| I[le bridge peut être opéré \n <a href='https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#bridge-op%C3%A9r%C3%A9-par-l%C3%A9diteur'>par moi</a> \n ou <a href='https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#bridge-op%C3%A9r%C3%A9-par-eimis'>par EIMIS</a>]
     F --> |client Matrix| J[Je devrai utiliser \n un client \n <b>branché sur Synapse EIMIS</b>]
 ```
 
