@@ -1,8 +1,10 @@
-Dans l'architecture de Matrix il existe un lien fort entre le serveur de messagerie Synapse et l'identifiant (MXID) des utilisateurs qu'il héberge. Ceci implique qu'en fonction de l'architecture qui sera choisit, un utilisateur physique pourra voir 1 ou plusieurs identifiants : 
-- dans une architecture centralisée classique (1 seul serveur), chaque utilisateur ne possède qu'un seul identifiant
+Dans l'architecture de Matrix il existe un lien fort entre le serveur de messagerie Synapse et l'identifiant (MXID) des utilisateurs qu'il héberge. Ceci implique qu'en fonction de l'architecture qui sera choisie, un utilisateur physique pourra avoir 1 ou plusieurs identifiants : 
+- dans une architecture centralisée (1 seul serveur), chaque utilisateur ne possède qu'un seul identifiant
 - dans une architecture fédérée (X serveurs opérés par X éditeurs), un utilisateur physique peut avoir de 1 à X identifiants différents.
 
-L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantages et inconvénients de ces 2 scénario afin de prendre une décision. Cependant elle peut déjà fournir aux éditeurs de Messageries Instantanées de Santé les arbres de décision suivants concernant les choix qu'ils auront à faire en terme d'implémentation de la solution EIMIS
+L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantages et inconvénients de ces 2 scénarii afin de choisir lequel sera utilisé.  
+
+Cependant elle peut déjà fournir aux éditeurs de Messageries Instantanées de Santé les arbres de décision suivants concernant les choix qu'ils auront à faire en terme d'implémentation de la solution EIMIS
 
 - Scénario architecture centralisée (MXID unique)
 
