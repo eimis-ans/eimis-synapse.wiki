@@ -10,11 +10,11 @@ L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantag
 flowchart TD
     D[En tant qu'éditeur \n je veux me brancher à EIMIS \n dans une <b>architecture centralisée</b>]
     D --> F{Quel type de branchement \n vais-je choisir?}
-    F --> |bridge| G[le bridge doit être <b>opéré par EIMIS</b>]
+    F --> |bridge| G[le bridge doit être <b>opéré <a href='https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#bridge-op%C3%A9r%C3%A9-par-eimis'>par EIMIS</a></b>]
     F --> |client Matrix| K[client Matrix]    
     K{Ma solution est-elle  \n déjà basée sur Matrix?}
-    K --> |oui| M[Je devrai utiliser \n un client multi-account \n <b>branché sur Synapse EIMIS</b>]
-    K --> |non| L[Je devrai utiliser \n un client \n <b>branché sur Synapse EIMIS</b>]
+    K --> |oui| M[Je devrai utiliser \n un <a href='https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#client-matrix-multi-account-branch%C3%A9-sur-serveur-eimis'><b>client multi-account \n branché sur Synapse EIMIS</b></a>]
+    K --> |non| L[Je devrai utiliser \n un client \n <b><a href='https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#client-matrix-branch%C3%A9-sur-serveur-eimis'>branché sur Synapse EIMIS</a></b>]
 ```
 
 
