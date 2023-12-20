@@ -80,3 +80,6 @@ Implications:
 ## Fédération de serveurs Matrix
 ![Fédération de serveurs Matrix](./matrix_federation.drawio.svg)  
 L'éditeur fédère son serveur Matrix avec celui d'EIMIS
+
+Implications:
+- Peu de développement si le protocole Matrix est respecté
