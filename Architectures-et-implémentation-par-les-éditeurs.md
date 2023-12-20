@@ -47,7 +47,8 @@ Implications:
 - Le bridge devra être "certifié" par EIMIS pour être raccordé au serveur Matrix central
 - A chaque modification du bridge par l'éditeur la nouvelle version devra être livrée à EIMIS avec sa configuration
 - Bridge complexe car doit manipuler les utilisateurs réels du Matrix central
-- Impact potentiel sur l'architecture de la solution éditeur et sur la certification HDS
+- Impact sur l'architecture de la solution éditeur et sur la certification HDS
+- Impact sur l'UI : dans les conversations EIMIS seules les fonctionnalités prises en charge par le bridge soient affichées
 
 ## Bridge opéré par l'éditeur
 ![bridge opéré par éditeur](./bridge_editor.drawio.svg)  
@@ -59,20 +60,21 @@ Implications:
 - Bridge standard
 - Impact potentiel sur l'architecture de la solution éditeur et sur la certification HDS
 - Intégration de la brique de réconciliation des comptes (module synapse + sdk forkés pas eimis)
+- Impact sur l'UI : dans les conversations EIMIS seules les fonctionnalités prises en charge par le bridge soient affichées
 
 ## Client Matrix branché sur serveur EIMIS
 ![Client branché sur synapse EIMIS](./client_eimis.drawio.svg)  
 L'éditeur intègre dans son application un client Matrix.
 
 Implications:
-- Impact potentiel sur l'UI de la solution éditeur
+- Impact sur l'UI de la solution éditeur
 
 ## Client Matrix multi-account branché sur serveur EIMIS
 ![Client multi-account branché sur synapse EIMIS](./client_multiaccount_eimis.drawio.svg)  
 L'éditeur développe une fonctionnalité de type multi-comptes sur son client actuel de façon à pouvoir se connecter soit à son serveur Matrix, soit au serveur Matrix d'EIMIS.
 
 Implications:
-- Impact potentiel sur l'UI de la solution éditeur
+- Impact sur l'UI de la solution éditeur
 
 ## Fédération de serveurs Matrix
 ![Fédération de serveurs Matrix](./matrix_federation.drawio.svg)  
