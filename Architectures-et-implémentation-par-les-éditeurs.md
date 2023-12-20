@@ -43,6 +43,10 @@ flowchart TD
 ![bridge opéré par EIMIS](./bridge_eimis.drawio.svg)  
 L'éditeur développe un bridge et sa configuration, livre le tout à EIMIS pour être opéré sur son infrastructure.
 
+Implications : 
+- Le bridge devra être "certifié" par EIMIS pour être raccordé au serveur Matrix central
+- à chaque modification du bridge par l'éditeur la nouvelle version devra être livrée à EIMIS avec sa configuration
+
 ## Bridge opéré par l'éditeur
 ![bridge opéré par éditeur](./bridge_editor.drawio.svg)  
 L'éditeur développe un bridge et sa configuration.  
