@@ -2,9 +2,9 @@ Dans l'architecture de Matrix il existe un lien fort entre le serveur de message
 - dans une architecture centralisée (1 seul serveur), chaque utilisateur ne possède qu'un seul identifiant
 - dans une architecture fédérée (X serveurs opérés par X éditeurs), un utilisateur physique peut avoir de 1 à X identifiants différents.
 
-L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantages et inconvénients de ces 2 scénarii afin de choisir lequel sera utilisé.  
+L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantages et inconvénients de ces 2 scénarios afin de choisir lequel sera utilisé.  
 
-Cependant elle peut déjà fournir aux éditeurs de Messageries Instantanées de Santé les arbres de décision suivants concernant les choix qu'ils auront à faire en terme d'implémentation de la solution EIMIS
+Cependant elle peut déjà fournir aux éditeurs de Messageries Instantanées de Santé les arbres de décision suivants concernant les choix qu'ils auront à faire en terme de mode de raccordement au réseau Matrix EIMIS
 
 - Scénario architecture centralisée (MXID unique)
 
@@ -37,7 +37,7 @@ flowchart TD
     F --> |client Matrix| J[Je devrai utiliser \n un client \n <b><a href='https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#client-matrix-branch%C3%A9-sur-serveur-eimis'>branché sur Synapse EIMIS</a></b>]
 ```
 
-# Synthèse des choix d'implémentation
+# Synthèse des modes de raccordement
 
 ## Bridge opéré par EIMIS
 ![bridge opéré par EIMIS](./bridge_eimis.drawio.svg)  
