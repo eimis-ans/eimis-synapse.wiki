@@ -60,7 +60,7 @@ Implications:
 - Nécessite du développement
 - Bridge standard
 - Impact potentiel sur l'architecture de la solution éditeur et sur la certification HDS
-- Intégration de la brique de réconciliation des comptes
+- Intégration de la brique de réconciliation des comptes (module synapse + sdk forkés pas eimis)
 
 ## Client Matrix branché sur serveur EIMIS
 ![Client branché sur synapse EIMIS](./client_eimis.drawio.svg)  
@@ -83,4 +83,4 @@ Implications:
 L'éditeur fédère son serveur Matrix avec celui d'EIMIS
 
 Implications:
-- Intégration de la brique de réconciliation des comptes
+- Intégration de la brique de réconciliation des comptes (module synapse + sdk forkés pas eimis)
