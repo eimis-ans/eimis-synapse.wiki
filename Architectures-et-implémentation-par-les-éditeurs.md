@@ -43,9 +43,10 @@ flowchart TD
 ![bridge opéré par EIMIS](./bridge_eimis.drawio.svg)  
 L'éditeur développe un bridge et sa configuration, livre le tout à EIMIS pour être opéré sur son infrastructure.
 
-Implications : 
+Implications: 
+- Nécessite du développement
 - Le bridge devra être "certifié" par EIMIS pour être raccordé au serveur Matrix central
-- à chaque modification du bridge par l'éditeur la nouvelle version devra être livrée à EIMIS avec sa configuration
+- A chaque modification du bridge par l'éditeur la nouvelle version devra être livrée à EIMIS avec sa configuration
 
 ## Bridge opéré par l'éditeur
 ![bridge opéré par éditeur](./bridge_editor.drawio.svg)  
@@ -53,13 +54,22 @@ L'éditeur développe un bridge et sa configuration.
 Il opère ce bridge ainsi que le serveur Matrix auquel il est rattaché.  
 Le serveur Matrix de l'éditeur est fédéré avec le serveur Matrix d'EIMIS.
 
+Implications:
+- Nécessite du développement
+
 ## Client Matrix branché sur serveur EIMIS
 ![Client branché sur synapse EIMIS](./client_eimis.drawio.svg)  
 L'éditeur intègre dans son application un client Matrix.
 
+Implications:
+- Nécessite du développement
+
 ## Client Matrix multi-account branché sur serveur EIMIS
 ![Client multi-account branché sur synapse EIMIS](./client_multiaccount_eimis.drawio.svg)  
 L'éditeur développe une fonctionnalité de type multi-comptes sur son client actuel de façon à pouvoir se connecter soit à son serveur Matrix, soit au serveur Matrix d'EIMIS.
+
+Implications:
+- Nécessite du développement
 
 ## Fédération de serveurs Matrix
 ![Fédération de serveurs Matrix](./matrix_federation.drawio.svg)  
