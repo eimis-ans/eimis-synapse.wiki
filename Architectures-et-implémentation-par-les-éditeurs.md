@@ -56,6 +56,7 @@ Le serveur Matrix de l'éditeur est fédéré avec le serveur Matrix d'EIMIS.
 
 Implications:
 - Nécessite du développement
+- L'éditeur a plus de liberté sur la gestion des utilisateurs
 
 ## Client Matrix branché sur serveur EIMIS
 ![Client branché sur synapse EIMIS](./client_eimis.drawio.svg)  
