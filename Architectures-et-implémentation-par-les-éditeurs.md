@@ -82,4 +82,4 @@ Implications:
 L'éditeur fédère son serveur Matrix avec celui d'EIMIS
 
 Implications:
-- Peu de développement si le protocole Matrix est respecté
+- Embarquement des développements faits pour le POC
