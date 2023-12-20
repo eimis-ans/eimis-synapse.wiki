@@ -68,6 +68,7 @@ L'éditeur intègre dans son application un client Matrix.
 
 Implications:
 - Impact sur l'UI de la solution éditeur
+- Intégration de la brique de réconciliation des comptes (module synapse + sdk forkés pas eimis)
 
 ## Client Matrix multi-account branché sur serveur EIMIS
 ![Client multi-account branché sur synapse EIMIS](./client_multiaccount_eimis.drawio.svg)  
@@ -75,6 +76,7 @@ L'éditeur développe une fonctionnalité de type multi-comptes sur son client a
 
 Implications:
 - Impact sur l'UI de la solution éditeur
+- Intégration de la brique de réconciliation des comptes (module synapse + sdk forkés pas eimis)
 
 ## Fédération de serveurs Matrix
 ![Fédération de serveurs Matrix](./matrix_federation.drawio.svg)  
