@@ -1,0 +1,4 @@
+  - [Infrastructure actuelle](https://github.com/eimis-ans/eimis-synapse/wiki/Infrastructure-actuelle)
+  - [Raccordement au réseau EIMIS]()
+    - [Tous les raccordement](https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs)
+    - [Se fédérer](https://github.com/eimis-ans/eimis-synapse/wiki/Serveur-EIMIS-d%C3%A9di%C3%A9-aux-tests-des-partenaires)
