@@ -1,4 +1,5 @@
-Dans l'architecture de Matrix il existe un lien fort entre le serveur de messagerie Matrix et l'identifiant (MXID) des utilisateurs qu'il héberge. Ceci implique qu'en fonction de l'architecture qui sera choisie, un utilisateur physique pourra avoir 1 ou plusieurs identifiants : 
+Dans l'architecture de Matrix il existe un lien fort entre le serveur de messagerie Matrix et l'identifiant (MXID) des utilisateurs qu'il héberge. Ceci implique qu'en fonction de l'architecture qui sera choisie, un utilisateur physique pourra avoir 1 ou plusieurs identifiants :
+ 
 - dans une architecture centralisée (1 seul serveur), chaque utilisateur ne possède qu'un seul identifiant
 - dans une architecture fédérée (X serveurs opérés par X éditeurs), un utilisateur physique peut avoir de 1 à X identifiants différents.
 
@@ -6,7 +7,7 @@ L'équipe d'EIMIS est actuellement (fin 2023) en cours d'évaluation des avantag
 
 Cependant elle peut déjà fournir aux éditeurs de Messageries Instantanées de Santé les arbres de décision suivants concernant les choix qu'ils auront à faire en terme de mode de raccordement au réseau Matrix EIMIS
 
-- Scénario architecture centralisée (MXID unique)
+## Scénario architecture centralisée (MXID unique)
 
 ```mermaid
 flowchart TD
@@ -19,9 +20,7 @@ flowchart TD
     K --> |non| L[Je devrai utiliser \n un client \n <b><a href='https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#client-matrix-branch%C3%A9-sur-serveur-eimis'>branché sur serveur EIMIS</a></b>]
 ```
 
-
-
-- Scénario architecture fédérée (MXID multiples)
+## Scénario architecture fédérée (MXID multiples)
 
 ```mermaid
 flowchart TD
@@ -46,7 +45,7 @@ L'éditeur développe un bridge et sa configuration, livre le tout à EIMIS pour
 Implications: 
 - Le bridge devra être "certifié" par EIMIS pour être raccordé au serveur Matrix central
 - A chaque modification du bridge par l'éditeur la nouvelle version devra être livrée à EIMIS avec sa configuration
-- Bridge complexe car doit manipuler les utilisateurs réels du Matrix central
+- Le Bridge n'est pas un bridge Matrix standard et doit utiliser l'option [JWT](https://matrix-org.github.io/synapse/latest/jwt.html) de Synapse. Grâce au jeton récupéré on peut ensuite demandé un token valide pour n'importe quel utilisateur.
 - Impact sur l'architecture de la solution éditeur et sur la certification HDS
 - Impact sur l'UI : dans les conversations EIMIS seules les fonctionnalités prises en charge par le bridge soient affichées
 
