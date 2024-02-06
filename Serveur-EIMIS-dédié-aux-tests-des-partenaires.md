@@ -17,12 +17,17 @@ Ce serveur contient :
 Veuillez prendre en compte le limitations suivantes.
 Ce serveur
 - pourra être réinitialisé si besoin par l'équipe EIMIS.  
-=> :warning: tous les échanges et données présentes sur ce serveur sont à considérer comme éphémères :warning:  
-- est accessible à n'importe quelle personne pourvu qu'elle possède un email.
-- est sur un hébergement de type HDS  
-=> :warning: Il faut toutefois faire attention à ne transmettre aucune donnée sensible. :warning:  
+> [!IMPORTANT]  
+> Tous les échanges et données présentes sur ce serveur sont à considérer comme éphémères
 
-:information_source: : Ce serveur est fermé à la fédération, si vous voulez connecter votre serveur, nous devons vous ajouter dans la [whitelist](https://matrix-org.github.io/synapse/latest/usage/configuration/config_documentation.html#federation_domain_whitelist). :information_source:
+- est accessible à n'importe quelle personne pourvu qu'elle possède un email.
+- est sur un hébergement de type HDS
+
+> [!IMPORTANT]  
+> Il faut toutefois faire attention à ne transmettre aucune donnée sensible.
+
+> [!NOTE]
+> Ce serveur est fermé à la fédération, si vous voulez connecter votre serveur, nous devons vous ajouter dans la [whitelist](https://matrix-org.github.io/synapse/latest/usage/configuration/config_documentation.html#federation_domain_whitelist).
 
 # Mode d'emploi
 
