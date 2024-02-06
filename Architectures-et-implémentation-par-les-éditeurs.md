@@ -85,7 +85,7 @@ Implications:
 ## Fédération de serveurs Matrix
 
 ![Fédération de serveurs Matrix](./matrix_federation.drawio.svg)  
-L'éditeur fédère son serveur Matrix avec celui d'EIMIS
+L'éditeur fédère son serveur Matrix avec celui d'EIMIS et voici [les détails](https://github.com/eimis-ans/eimis-synapse/wiki/Serveur-EIMIS-d%C3%A9di%C3%A9-aux-tests-des-partenaires)
 
 Implications:
 - Intégration de la brique de réconciliation des comptes (module Matrix + sdk forkés pas eimis)
