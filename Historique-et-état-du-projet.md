@@ -17,8 +17,9 @@
 ## Tout au long de 2023
 
 - animation d'une communauté d'éditeur de logiciel de santé
+- recrutement d'acteurs de la santé et beta testeur pour mettre en place les expérimentations visant à tester nos hypothèses
 - déploiement de serveurs et clients Matrix.
-- Mise à l'épreuve du protocole Matrix pour interopérer les solutions des éditeurs partenaires.
+- mise à l'épreuve du protocole Matrix pour interopérer les solutions des éditeurs partenaires.
 
 ## Décembre 2030
 
