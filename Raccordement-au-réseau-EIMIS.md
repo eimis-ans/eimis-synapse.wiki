@@ -1,2 +1,2 @@
-- [Tous les raccordement](https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs)
-- [Se fédérer](https://github.com/eimis-ans/eimis-synapse/wiki/Serveur-EIMIS-d%C3%A9di%C3%A9-aux-tests-des-partenaires)
+- [Tous les raccordements](https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs)
+- [Fédérer son serveur Matrix](https://github.com/eimis-ans/eimis-synapse/wiki/Serveur-EIMIS-d%C3%A9di%C3%A9-aux-tests-des-partenaires)
