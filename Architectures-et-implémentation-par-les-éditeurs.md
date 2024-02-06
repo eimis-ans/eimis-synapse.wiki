@@ -56,7 +56,7 @@ Implications:
 L'éditeur développe un bridge et sa configuration.  
 Il opère ce bridge ainsi que le serveur Matrix auquel il est rattaché.  
 Le serveur Matrix de l'éditeur est fédéré avec le serveur Matrix d'EIMIS.
-[Détails sur l’implémentation d'un bridge Matrix](https://github.com/eimis-ans/eimis-synapse/wiki/D%C3%A9velopper-un-bridge-entre-une-MIS-et-Matrix)
+[Détails sur l’implémentation d'un bridge Matrix](https://github.com/eimis-ans/eimis-synapse/wiki/D%C3%A9velopper-un-bridge-entre-une-MIS-et-Matrix). Example de [déploiement d'un bridge libre pour teams](https://github.com/eimis-ans/eimis-synapse/wiki/Proc%C3%A9dure-d'activation-du-bridge-Teams-open-source)
 
 Implications:
 - Bridge standard
