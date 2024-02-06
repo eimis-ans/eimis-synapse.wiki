@@ -1,29 +1,32 @@
-L'équipe d'EIMIS met à disposition des partenaires (éditeurs, GRADeS, ...) une instance d'un serveur Matrix afin qu'ils puissent réaliser leurs tests d'interopérabilité.
+L'équipe d'EIMIS met à disposition des partenaires (éditeurs, GRADeS, CPTS ...) une instance d'un serveur Matrix afin qu'ils puissent réaliser leurs tests d'interopérabilité.
 
 # Informations techniques
-Ce serveur est basé sur synapse, l'implémentation de référence du backend Matrix. 
 
-URL : https://matrix.preprod.eimis.incubateur.net/_matrix/
+Ce serveur est basé sur [Synapse](https://github.com/element-hq/synapse/), l'implémentation de référence du backend Matrix. 
 
-Ce serveur contient : 
-- un salon de discussion public `#public_federation:matrix.preprod.eimis.incubateur.net` joignable en cliquant sur ce lien :
-https://matrix.to/#/#public_federation:matrix.preprod.eimis.incubateur.net
-- un salon de discussion privé accessible sur invitation (à demander par mail à l'équipe eimis : [eimis@beta.gouv.fr](mailto:eimis@beta.gouv.fr)):  
+URL : [https://matrix.preprod.eimis.incubateur.net](https://matrix.preprod.eimis.incubateur.net/.well-known/matrix/server)
+
+Ce serveur contient :
+
+- un salon de discussion public `#public_federation:matrix.preprod.eimis.incubateur.net` accessible cliquant sur ce lien :
+<https://element.preprod.eimis.incubateur.net/#/room/!vIatREkTHRNudFGhhA:matrix.preprod.eimis.incubateur.net>
+- d'autres salon de discussion privés accessibles sur invitation (à demander par mail à l'équipe eimis : [eimis@beta.gouv.fr](mailto:eimis@beta.gouv.fr)):  
 
 # Limitations
+
 Veuillez prendre en compte le limitations suivantes.
 Ce serveur
-- n'est adossé à aucune sauvegarde pour l'instant
-- sera réinitialisé à chaque fin de sprint de l'équipe EIMIS.  
-=> :warning: tous les échanges et données présentes sur ce serveur sont à considéré comme éphémères :warning:  
+- pourra être réinitialisé si besoin par l'équipe EIMIS.  
+=> :warning: tous les échanges et données présentes sur ce serveur sont à considérer comme éphémères :warning:  
 - est accessible à n'importe quelle personne pourvu qu'elle possède un email.
-- n'est pas sur un hébergement de type HDS  
-=> :warning: Il faut donc faire attention à ne transmettre aucune donnée sensible. :warning:  
+- est sur un hébergement de type HDS  
+=> :warning: Il faut toutefois faire attention à ne transmettre aucune donnée sensible. :warning:  
 
-:warning: Ne fédérez pas votre serveur de production avec ce serveur de test, utilisez un serveur de développement ou de test. :warning:
+:information_source: : Ce serveur est fermé à la fédération, si vous voulez connecter votre serveur, nous devons vous ajouter dans la [whitelist](https://matrix-org.github.io/synapse/latest/usage/configuration/config_documentation.html#federation_domain_whitelist). :information_source:
 
 # Mode d'emploi
-Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantannée (MI) et le serveur de test Matrix, vous devrez suivre les 3 étapes suivantes.
+
+Pour pouvoir tenter une fédération entre votre serveur de Messagerie Instantanée (MI) et le serveur de test Matrix, vous devrez suivre les 3 étapes suivantes.
 
 1. [Créer votre utilisateur de test sur le serveur de Matrix Eimis](https://github.com/eimis-ans/eimis-synapse/wiki/Cr%C3%A9er-un-utilisateur-sur-le-serveur-de-test)
 
@@ -39,8 +42,10 @@ Vous pourrez alors évaluer la capacité de votre serveur à se fédérer via le
 Une fois que votre MI aura validé sa capacité à être fédérée vous pourrez retrouver l'utilisateur créé sur le serveur Matrix Eimis en le recherchant avec cette référence : 
 @<nom d'utilisateur>:matrix.preprod.eimis.incubateur.net  
 Par exemple, si l'utilisateur créé est "compte_test" alors il pourra être trouvé avec la référence :  
-`@compte_test:matrix.preprod.eimis.incubateur.net`  
-![image](https://user-images.githubusercontent.com/6680053/220411649-a1a70ba0-84de-4ca0-8d5f-ece44e8ca56e.png)  
+`@compte_test:matrix.preprod.eimis.incubateur.net`
+
+![image](https://user-images.githubusercontent.com/6680053/220411649-a1a70ba0-84de-4ca0-8d5f-ece44e8ca56e.png)
+
 une fois l'utilisateur trouvé, vous n'avez plus qu'à ouvrir la discussion avec lui.
 
 Si vous avez réussi à établir une discussion entre votre utilisateur de test sur Matrix et un utilisateur sur votre MI,  
