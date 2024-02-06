@@ -22,7 +22,7 @@
 
 ## Décembre 2030
 
-Un Openlab [TODO une page wiki sur l'openlab]() à Paris campus santé nous a permis de prendre les décisions suivantes pour les premières expérimentations:
+Un [Openlab à PariSanté Campus](https://github.com/eimis-ans/eimis-synapse/wiki/Openlab-PariSant%C3%A9-Campus) nous a permis de prendre les décisions suivantes pour les premières expérimentations:
 
 - la première expérimentation sera [centralisée](https://github.com/eimis-ans/eimis-synapse/wiki/Architectures-et-impl%C3%A9mentation-par-les-%C3%A9diteurs#sc%C3%A9nario-architecture-centralis%C3%A9e-mxid-unique)
 - le chiffrement de bout en bout sera mis de coté
