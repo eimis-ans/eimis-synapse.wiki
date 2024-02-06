@@ -50,10 +50,13 @@ Implications:
 - Impact sur l'UI : dans les conversations EIMIS seules les fonctionnalités prises en charge par le bridge soient affichées
 
 ## Bridge opéré par l'éditeur
+
 ![bridge opéré par éditeur](./bridge_editor.drawio.svg)  
+
 L'éditeur développe un bridge et sa configuration.  
 Il opère ce bridge ainsi que le serveur Matrix auquel il est rattaché.  
 Le serveur Matrix de l'éditeur est fédéré avec le serveur Matrix d'EIMIS.
+[Détails sur l’implémentation d'un bridge Matrix](https://github.com/eimis-ans/eimis-synapse/wiki/D%C3%A9velopper-un-bridge-entre-une-MIS-et-Matrix)
 
 Implications:
 - Bridge standard
@@ -62,6 +65,7 @@ Implications:
 - Impact sur l'UI : dans les conversations EIMIS seules les fonctionnalités prises en charge par le bridge soient affichées
 
 ## Client Matrix branché sur serveur EIMIS
+
 ![Client branché sur synapse EIMIS](./client_eimis.drawio.svg)  
 L'éditeur intègre dans son application un client Matrix.
 
@@ -70,6 +74,7 @@ Implications:
 - Intégration de la brique de réconciliation des comptes (sdk forkés pas eimis)
 
 ## Client Matrix multi-account branché sur serveur EIMIS
+
 ![Client multi-account branché sur synapse EIMIS](./client_multiaccount_eimis.drawio.svg)  
 L'éditeur développe une fonctionnalité de type multi-comptes sur son client actuel de façon à pouvoir se connecter soit à son serveur Matrix, soit au serveur Matrix d'EIMIS.
 
@@ -78,6 +83,7 @@ Implications:
 - Intégration de la brique de réconciliation des comptes (sdk forkés pas eimis)
 
 ## Fédération de serveurs Matrix
+
 ![Fédération de serveurs Matrix](./matrix_federation.drawio.svg)  
 L'éditeur fédère son serveur Matrix avec celui d'EIMIS
 
