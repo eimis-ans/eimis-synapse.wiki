@@ -1,4 +1,4 @@
-- [Accueuil](https://github.com/eimis-ans/eimis-synapse/wiki)
+- [Acceuil](https://github.com/eimis-ans/eimis-synapse/wiki)
 - [Historique et état du projet](https://github.com/eimis-ans/eimis-synapse/wiki/Historique-et-%C3%A9tat-du-projet)
 - [Infrastructure EIMIS](https://github.com/eimis-ans/eimis-synapse/wiki/Infrastructure-EIMIS)
   - [Infrastructure actuelle](https://github.com/eimis-ans/eimis-synapse/wiki/Infrastructure-actuelle)
