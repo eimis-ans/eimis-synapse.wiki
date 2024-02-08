@@ -21,7 +21,7 @@
 - déploiement de serveurs et clients Matrix.
 - mise à l'épreuve du protocole Matrix pour interopérer les solutions des éditeurs partenaires.
 
-## Décembre 2030
+## Décembre 2023
 
 Un [Openlab à PariSanté Campus](https://github.com/eimis-ans/eimis-synapse/wiki/Openlab-PariSant%C3%A9-Campus) nous a permis de prendre les décisions suivantes pour les premières expérimentations:
 
