@@ -20,7 +20,7 @@ Vous avez déjà (ou vous comptez) proposer à vos utilisateurs une messagerie i
 
 - _EIMIS vous informe sur le but de la démarche et les différents jalons_
 - Vous êtes invités aux démos toutes les 3 semaines
-- Pourquoi rejoindre le réseau EIMIS? un lien vers une page
+- Vous avez toutes les infos nécessaires pour décider de la suite 
 
 ## 🚩Vous voyez l’intérêt de participer au réseau
 
