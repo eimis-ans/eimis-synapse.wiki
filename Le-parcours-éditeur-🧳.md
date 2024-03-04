@@ -26,8 +26,8 @@ Vous souhaitez intégrer l’EIMIS
 
 ### Expérimentations
 
-- Vous identifiez une population de beta testeurs qui auraient besoin de communiquer avec des interlocuteurs externes à votre structure. Mettant le cas échéant L’équipe EIMIS en relation avec d’autres éditeurs.
-- _L’équipe EIMIS définie avec vous et les différents partenaires_
+- Vous identifiez une population de beta testeurs qui auraient besoin de communiquer avec des interlocuteurs qui ne sont pas utilisateurs de votre solution, mettant le cas échéant L’équipe EIMIS en relation avec d’autres éditeurs.
+- _L’équipe EIMIS définit avec vous et les différents partenaires_
   - _des terrains d’expérimentation_
   - _les cas d’usage_
   - _embarque les beta testeurs_
