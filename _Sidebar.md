@@ -1,5 +1,6 @@
 - [Accueil](https://github.com/eimis-ans/eimis-synapse/wiki)
 - [Historique et état du projet](https://github.com/eimis-ans/eimis-synapse/wiki/Historique-et-%C3%A9tat-du-projet)
+- [Parcours éditeur](https://github.com/eimis-ans/eimis-synapse/wiki/Le-parcours-%C3%A9diteur-%F0%9F%A7%B3)
 - [Infrastructure EIMIS](https://github.com/eimis-ans/eimis-synapse/wiki/Infrastructure-EIMIS)
   - [Infrastructure actuelle](https://github.com/eimis-ans/eimis-synapse/wiki/Infrastructure-actuelle)
   - [Raccordement au réseau EIMIS](https://github.com/eimis-ans/eimis-synapse/wiki/Raccordement-au-r%C3%A9seau-EIMIS)
