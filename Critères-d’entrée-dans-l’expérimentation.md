@@ -1,6 +1,6 @@
 **Charte d'Engagement des éditeurs de messageries instantanées partenaires de l'expérimentation EIMIS**
 
-Afin de garantir le bon déroulement des expérimentations, nous prions nos partenaires éditeurs de bien vouloir vous conformer aux critères énoncés ci-dessous:
+Afin de garantir le bon déroulement des expérimentations, nous prions nos partenaires éditeurs de bien vouloir se conformer aux critères énoncés ci-dessous:
 
 ## Critères Généraux
 
