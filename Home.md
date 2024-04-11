@@ -2,17 +2,17 @@
 
 ## Que fait-on ?
 
-Nous permettons à tous les professionnels de santé d’échanger des messages et des documents simplement et en toute sécurité, en instantané.
-
-Nous créons des conditions favorables à l’adoption des messageries instantanées sécurisées professionnelles, en remplacement de l’usage des outils grand public.
+EIMIS permet à tous les professionnels de santé de contacter facilement leurs interlocuteurs et d'échanger avec eux. C'est un réseau unifié de messagerie instantanée qui rassemble tous les professionnels de santé au même endroit.
 
 ## Notre hypothèse : unifions le réseau, pas les outils
 
-Les professionnels de santé utiliseraient davantage leur messagerie instantanée sécurisée s'ils étaient certains d'y trouver leurs interlocuteurs et d'y obtenir une réponse.
+Nous pensons que les professionnels de santé utiliseraient davantage leur messagerie instantanée sécurisée s'ils étaient certains d'y trouver leurs interlocuteurs et d'y obtenir une réponse.
 
-Nous visons donc à permettre à tous les professionnels de santé de communiquer grâce à la mise en œuvre d’un réseau unifié de messagerie instantanée auquel chacun peut se connecter depuis l'outil de son choix.
+EIMIS peut donc être utilisé depuis différents outils déjà déployés dans le secteur de la santé. Ainsi, chaque professionnel de santé peut continuer à utiliser sa messagerie instantanée habituelle pour échanger avec les autres : pas besoin d'utiliser le même outil, ni de changer.
 
-Nous expérimentons l'usage du protocole Matrix pour permettre à différentes messageries instantanées de se fédérer ou de s'inter-opérer via ce réseau.
+Nous créons ainsi les conditions d'une adoption accrue des outils sécurisés dédiés aux professionnels de santé, en leur permettant d'atteindre collectivement une masse critique d'utilisateurs.
+
+Pour permettre à différentes messageries instantanées de se fédérer ou de s'inter-opérer via ce réseau, nous expérimentons l'usage du protocole matrix.
 
 ## Comment participer ?
 
