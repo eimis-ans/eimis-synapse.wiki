@@ -6,13 +6,13 @@ Nous permettons à tous les professionnels de santé d’échanger des messages 
 
 Nous créons des conditions favorables à l’adoption des messageries instantanées sécurisées professionnelles, en remplacement de l’usage des outils grand public.
 
-## Notre hypothèse
+## Notre hypothèse : unifions le réseau, pas les outils
 
 Les professionnels de santé utiliseraient davantage leur messagerie instantanée sécurisée s'ils étaient certains d'y trouver leurs interlocuteurs et d'y obtenir une réponse.
 
-Nous visons donc à permettre à tous les professionnels de santé de communiquer, même lorsqu’ils utilisent des outils différents, grâce à la mise en œuvre d’une inter-opérabilité entre les messageries instantanées de santé existantes.
+Nous visons donc à permettre à tous les professionnels de santé de communiquer grâce à la mise en œuvre d’un réseau unifié de messagerie instantanée auquel chacun peut se connecter depuis l'outil de son choix.
 
-Nous expérimentons l'usage du protocole Matrix pour permettre à différentes messageries instantanées de se fédérer, ou de s'inter-opérer via des ponts.
+Nous expérimentons l'usage du protocole Matrix pour permettre à différentes messageries instantanées de se fédérer ou de s'inter-opérer via ce réseau.
 
 ## Comment participer ?
 
